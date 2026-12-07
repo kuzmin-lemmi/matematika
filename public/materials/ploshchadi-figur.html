@@ -158,6 +158,12 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 12px;letter-spacing
 .ed-slide .es-pic label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font-weight:400}
 .ed-slide .es-pic select{font:inherit;max-width:100%;min-height:36px}
 .ed-slide #esDel[hidden]{display:none}
+@media (max-width:720px),(max-height:700px){
+  #board.editing{height:auto;min-height:100dvh;grid-template-rows:none;grid-auto-rows:max-content;align-content:start}
+  #board.editing .bbar,#board.editing .bctl{flex-wrap:wrap}
+  #board.editing .bstage svg{height:auto;max-height:55vh}
+  #board.editing .bnote{position:static;max-width:none;margin-top:8px}
+}
 @media (max-width:1150px){ .bbar .ttl{visibility:hidden} .bbar button .t{display:none} }
 /* ноутбук и проектор 1366 × 768: текст поджимается до 28px, остальная высота уходит чертежу */
 @media (max-height:860px){
